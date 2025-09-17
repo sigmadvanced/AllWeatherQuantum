@@ -1,0 +1,94 @@
+,Ticker,Name,Category,Area
+0,BIL,SPDR Bloomberg 1-3 Month T-Bill ETF,CASH,
+1,SHV,iShares Short Treasury Bond ETF,CASH,
+2,DBA,Invesco DB Agriculture Fund,Commodities,
+3,GLD,SPDR Gold Trust,Commodities,
+4,GDX,VanEck Gold Miners ETF,Commodities,
+5,USO,United States Oil Fund,Commodities,
+6,SLV,iShares Silver Trust,Commodities,
+7,WOOD,iShares Global Timber & Forestr,Commodities,
+8,IAU,iShares Gold Trust Shares of th,Commodities,
+9,XOP,SPDR S&P Oil & Gas Explor & Pro,Commodities,
+10,GSG,Ishares GSCI,Commodities,
+11,UUP,USD Bullish,Currencies,
+12,FXY,Yen Bullish,Currencies,
+13,FXF,Swiss Frank Bullish,Currencies,
+14,EZA,iShares MSCI South Africa,EM, South Africa
+15,AAXJ,iShares MSCI AC Asia ex Japan,EM, Broad ex Japan
+16,MCHI,iShares MSCI China,EM, China Broad
+17,FXI,iShares China Large-Cap,EM, China Large Cap
+18,EWH,iShares MSCI Hong Kong,EM, Hong Kong
+19,INDA,iShares MSCI India,EM, India
+20,EIDO,iShares MSCI Indonesia,EM, Indonesia
+21,EWM,iShares MSCI Malaysia,EM, Malaysia
+22,EPHE,iShares MSCI Philippines,EM, Philippines
+23,EWS,iShares MSCI Singapore,EM, Singapore
+24,EWY,iShares MSCI South Korea,EM, South Korea
+25,EWT,iShares MSCI Taiwan,EM, Taiwan
+26,THD,iShares MSCI Thailand,EM, Thailand
+27,VNM,VanEck Vietnam,EM, Vietnam
+28,GREK,Global X MSCI Greece,EM, Greece
+29,EPOL,iShares MSCI Poland,EM, Poland
+30,TUR,iShares MSCI Turkey,EM, Turkey
+31,EIS,iShares MSCI Israel,EM, Israel
+32,EWA,iShares MSCI Australia,EM, Australia
+33,ENZL,iShares MSCI New Zealand,EM, New Zealand
+34,EWW,iShares MSCI Mexico,EM, Mexico
+35,ARGT,Global X MSCI Argentina,EM, Argentina
+36,EWZ,iShares MSCI Brazil,EM, Brazil
+37,ILF,iShares Latin America 40,EM, Broad
+38,ECH,iShares MSCI Chile,EM, Chile
+39,COLO,Global X MSCI Colombia,EM, Colombia
+40,EPU,iShares MSCI Peru,EM, Peru
+41,EMLC,VanEck J.P. Morgan EM Local Currency,EM Bonds, EM Local
+42,LEMB,iShares EM Local Currency Bond,EM Bonds, EM Local
+43,EMB,iShares JP Morgan EM USD Bond,EM Bonds, EM USD Sovereign
+44,BWX,SPDR Bloomberg Intl Treasury,Int Bonds, Developed Treasuries
+45,IGOV,iShares Intl Treasury Bond,Int Bonds, Developed Treasuries
+46,IBND,SPDR Bloomberg Intl Corporate Bond,Int Bonds, Investment Grade Corp
+47,EWO,iShares MSCI Austria,Stocks, Austria
+48,EWK,iShares MSCI Belgium,Stocks, Belgium
+49,VGK,Vanguard FTSE Europe,Stocks, Broad
+50,EDEN,iShares MSCI Denmark,Stocks, Denmark
+51,EZU,iShares MSCI EMU,Stocks, Eurozone
+52,EFNL,iShares MSCI Finland,Stocks, Finland
+53,EIRL,iShares MSCI Ireland,Stocks, Ireland
+54,EWN,iShares MSCI Netherlands,Stocks, Netherlands
+55,ENOR,iShares MSCI Norway,Stocks, Norway
+56,EWP,iShares MSCI Spain,Stocks, Spain
+57,EWD,iShares MSCI Sweden,Stocks, Sweden
+58,EWL,iShares MSCI Switzerland,Stocks, Switzerland
+59,EWJ,iShares MSCI Japan,Stocks, Japan
+60,EWQ,iShares MSCI France,Stocks, France
+61,EWG,iShares MSCI Germany,Stocks, Germany
+62,EWI,iShares MSCI Italy,Stocks, Italy
+63,EWU,iShares MSCI United Kingdom,Stocks, UK
+64,EWC,iShares MSCI Canada,Stocks, Canada
+65,RSP,Equally Weighted Portfolio,US,Large Cap
+66,VOO,Vanguard S&P 500,US, Large Cap
+67,HYG,iShares iBoxx $ High Yield Corporate,US Bonds, High Yield Corp
+68,JNK,SPDR Bloomberg High Yield Bond,US Bonds, High Yield Corp
+69,LQD,iShares iBoxx $ Invest Grade Corporate,US Bonds, Investment Grade Corp
+70,MBB,iShares MBS ETF,US Bonds, Mortgage Backed
+71,MUB,iShares National Muni Bond,US Bonds, Municipal
+72,TIP,iShares TIPS Bond,US Gov, TIPS
+73,STIP,iShares 0-5 Year TIPS,US Gov, TIPS Short
+74,GOVT,iShares US Treasury Bond,US Gov, Treasuries All
+75,IEF,iShares 7-10 Year Treasury,US Gov, Treasuries Intermediate
+76,IEI,iShares 3-7 Year Treasury,US Gov, Treasuries Intermediate
+77,TLT,iShares 20+ Year Treasury,US Gov, Treasuries Long
+78,VGLT,Vanguard Long-Term Treasury,US Gov, Treasuries Long
+79,SHY,iShares 1-3 Year Treasury,US Gov, Treasuries Short
+80,AGG,iShares Core US Aggregate Bond,US Gov, Aggregate
+81,BND,Vanguard Total Bond Market,US Gov, Aggregate
+82,VOX,Communication Services ,US, Communication Services
+83,XLY,Consumer Discretionary Select Sector SPDR,US, Consumer Discretionary
+84,XLP,Consumer Staples Select Sector SPDR,US, Consumer Staples
+85,XLE,Energy Select Sector SPDR,US, Energy
+86,XLF,Financials Select Sector SPDR,US, Financials
+87,XLV,Health Care Select Sector SPDR,US, Health Care
+88,XLI,Industrials Select Sector SPDR,US, Industrials
+89,XLB,Materials Select Sector SPDR,US, Materials
+90,VNQ,Vanguard Real Estate ETF,US, Real Estate
+91,XLK,Technology Select Sector SPDR,US, Technology
+92,XLU,Utilities Select Sector SPDR,US, Utilities
